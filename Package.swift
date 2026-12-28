@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AiServiceKit",
-            url: "https://github.com/Apero-VisionLab/AiServiceKit-Binary/releases/download/5.8.2/AiServiceKit.xcframework.zip",
-            checksum: "c021deb8537269e36ba93a8986279497f5afa46198016bc484657bd8d9f85fb2"
+            url: "https://github.com/Apero-VisionLab/AiServiceKit-Binary/releases/download/5.9.0/AiServiceKit.xcframework.zip",
+            checksum: "8669717b75f03d5801429a9bcb34af4bbc23df9d5e9a6f59ab52f2e5cb8a1c57"
         )
     ]
 )
